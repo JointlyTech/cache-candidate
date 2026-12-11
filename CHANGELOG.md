@@ -1,3 +1,9 @@
+#### 3.1.4 (2026-12-11)
+
+##### Chores
+
+* **deps:**  massive update 2026-12 ([#58](https://github.com/JointlyTech/cache-candidate/pull/58)) ([d0b69efd](https://github.com/JointlyTech/cache-candidate/commit/d0b69efd67fa45305931c848b076e8d28551c792))
+
 #### 3.1.3 (2026-11-11)
 
 ##### Bug Fixes
